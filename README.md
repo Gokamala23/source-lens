@@ -136,6 +136,6 @@ SourceLens is a decision-support tool. Do not automatically penalize a writer,
 infer intent, or treat a high score as proof. Always show the passages to a
 qualified reviewer and consider quotes, citations, templates, and common phrases.
 
-## Author
+## Maintainer
 
-Karthik Guvvala
+Gokamala23
